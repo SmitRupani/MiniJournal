@@ -9,13 +9,14 @@ import mongoose from "mongoose";
 // }
 
 const entrySchema = new mongoose.Schema({
-  userId: {
-    type: mongoose.Schema.Types.ObjectId,
-    required: true
-  },
+//   userId: {
+//     type: mongoose.Schema.Types.ObjectId,
+//     required: true
+//   },
   date: {
     type: Date,
-    required: true
+    required: true,
+    default: Date.now
   },
   content: {
     type: String,
